@@ -4,24 +4,31 @@ line-height: 1.6;
 max-width: 700px;
 margin: auto;
 padding: 40px;
-background-color: #fafafa;
-}
-
-h1{
-text-align: center;
-margin-bottom: 10px;
+background-color:#fafafa;
 }
 
 .author{
-text-align: center;
-font-style: italic;
-margin-bottom: 40px;
+text-align:center;
+font-style:italic;
+margin-bottom:30px;
 }
 
-h2{
-margin-top: 30px;
+nav{
+margin-bottom:40px;
 }
 
-p{
-margin-bottom: 18px;
+.body-text{
+margin-bottom:18px;
+}
+
+.dialogue{
+margin-left:20px;
+font-style:italic;
+margin-bottom:18px;
+}
+
+.verse{
+text-align:center;
+font-style:italic;
+margin:30px 0;
 }
